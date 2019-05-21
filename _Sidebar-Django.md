@@ -1,3 +1,3 @@
-## Django 채팅방 구현
+## Django Chat Room
 
 * [Channels 설치하기](./Django-Chat-Room)
