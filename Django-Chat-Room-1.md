@@ -10,15 +10,17 @@
 pip install -U channels
 ```
 설치 후, channel을 app에 연결시켜준다.  
+Channels은 분리된 runserver 명령어를 제공하기에 충돌이 일어날 수 있어  
+이를 충돌을 막기위해 맨 위에 적어주는 것이 좋다.  
 **settings.py**  
 ```python
 INSTALLED_APPS = [
+    'channels',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.sites',
     ...
-    'channels',
 ]
 ```
 그 후 routing을 만든다. 
