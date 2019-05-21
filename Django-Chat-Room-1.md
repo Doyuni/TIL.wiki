@@ -5,6 +5,8 @@
 [channels](https://channels.readthedocs.io/en/latest/introduction.html)  
 문서에 따르면, Channels은 Django 프로젝트에서 HTTP뿐만 아니라 WebSockets, MQTT, chatbots 등을 다룰 수 있게 해준다고 나와있다.  
 또한 channel layers가 있는 이벤트기반 구조를 포함해 프로세스들간 통신을 쉽게 해주고 Django 프로젝트를 다른 프로세스들로 나눌 수 있다고 한다.  
+Django는 보통 클라이언트의 요청을 받고 응답을 보내기 위해 View를 호출한다. (반이중방식: 동시에 전송 불가능)  
+하지만 WebSockets은 전이중방식(동시에 전송 가능)이기에  
 
 일단 channels를 사용하기 위해 설치해보자.  
 ```shell
